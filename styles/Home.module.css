@@ -1,0 +1,424 @@
+
+.container {
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans', sans-serif;
+  background: #fcf9f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 3rem;
+  border-bottom: 1px solid #f3eae7;
+  background: #fcf9f8;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logoIcon {
+  font-size: 1.7rem;
+  color: #b85c38;
+}
+
+.brand {
+  color: #1b110d;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  font-style: normal;
+  font-family: 'Great Vibes', cursive;
+  padding: 1rem 2rem;
+  border: 2px solid #ed5b2a;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #fff 0%, #fcf9f8 100%);
+  box-shadow: 0 4px 12px rgba(237, 91, 42, 0.15);
+  position: relative;
+  overflow: hidden;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.brand::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, transparent 30%, rgba(237, 91, 42, 0.1) 50%, transparent 70%);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.brand:hover::before {
+  transform: translateX(100%);
+}
+
+.headerIcons {
+  display: flex;
+  gap: 0.7rem;
+  margin-left: auto;
+}
+.headerIcons button {
+  background: #f3eae7;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.7rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #1b110d;
+  transition: background 0.2s;
+}
+.headerIcons button:hover {
+  background: #ed5b2a;
+  color: #fff;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0 0 0;
+}
+
+.hero {
+  min-height: 340px;
+  background: linear-gradient(rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.4) 100%), url('/image-1.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 2rem 2.5rem 2rem;
+  box-shadow: 0 2px 16px rgba(184, 92, 56, 0.08);
+}
+.heroContent {
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: center;
+}
+.heroContent h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: -0.033em;
+  margin: 0;
+}
+.heroContent h2 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin: 0 0 1.2rem 0;
+}
+.cta {
+  background: #ed5b2a;
+  color: #fcf9f8;
+  border: none;
+  padding: 0.8rem 2.2rem;
+  border-radius: 0.7rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+.cta:hover {
+  background: #b85c38;
+}
+
+.section {
+  margin: 2.5rem 0 0 0;
+  padding: 0 2rem;
+}
+.section h2 {
+  color: #1b110d;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.015em;
+}
+
+.featuredScroll {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+.featuredCard {
+  min-width: 220px;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(184, 92, 56, 0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+.featuredImg {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+.featuredTitle {
+  color: #1b110d;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.featuredDesc {
+  color: #9a5f4c;
+  font-size: 0.97rem;
+}
+
+.featuredCollection {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 16px rgba(184, 92, 56, 0.08);
+  overflow: hidden;
+}
+
+.featuredCollectionImg {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.featuredCollectionContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+  padding: 2rem;
+  text-align: center;
+}
+
+.featuredCollectionDesc {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.featuredCollectionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.topButtons {
+  display: flex;
+  gap: 4rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.collectionBtn {
+  background: #ed5b2a;
+  color: #fff;
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 0.7rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(237, 91, 42, 0.3);
+}
+
+.collectionBtn:hover {
+  background: #b85c38;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(237, 91, 42, 0.4);
+}
+
+.viewAllBtn {
+  background: #ed5b2a;
+  color: #fff;
+  border: none;
+  padding: 1.5rem 4rem;
+  border-radius: 0.7rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 180px;
+  box-shadow: 0 4px 12px rgba(237, 91, 42, 0.3);
+}
+
+.viewAllBtn:hover {
+  background: #b85c38;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(237, 91, 42, 0.4);
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.2rem;
+}
+.productCard {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(184, 92, 56, 0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+.productImg {
+  width: 100%;
+  aspect-ratio: 1/1;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+.productTitle {
+  color: #1b110d;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.productDesc {
+  color: #9a5f4c;
+  font-size: 0.97rem;
+}
+
+.socialMediaSection {
+  margin: 3rem 0 0 0;
+  padding: 2.5rem 2rem;
+  background: #fff0e6;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.socialMediaContent {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.socialMediaContent h1 {
+  color: #1b110d;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.socialMediaContent p {
+  color: #1b110d;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.socialMediaLinks {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.socialLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  border-radius: 1rem;
+  text-decoration: none;
+  color: #1b110d;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(184, 92, 56, 0.1);
+  min-width: 120px;
+}
+
+.socialLink:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(184, 92, 56, 0.2);
+  background: #fcf9f8;
+}
+
+.socialIcon {
+  font-size: 2rem;
+  display: block;
+}
+
+.footer {
+  width: 100%;
+  padding: 2rem 0 1rem 0;
+  background: #fcf9f8;
+  text-align: center;
+  color: #9a5f4c;
+  font-size: 1rem;
+  border-top: 1px solid #f3eae7;
+  margin-top: 2rem;
+}
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 1.2rem;
+}
+.footerLinks a {
+  color: #9a5f4c;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+.footerLinks a:hover {
+  color: #ed5b2a;
+}
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  font-size: 1.3rem;
+  margin-bottom: 1.2rem;
+}
